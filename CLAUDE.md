@@ -19,6 +19,15 @@ A single-page personal portfolio for Salem Al-Rishi, a beginner learning HTML an
 - `/security-review`: checks for security problems before publishing. It needs a git repo. On Day 2 the manual check found no issues, and the photo had no GPS data.
 - `/init`: wrote this `CLAUDE.md` from the code. Rerun it, or edit this file, when the structure changes.
 
+## What this portfolio must prove
+
+Every change to the site should support at least one of these. Details and the three reference sites are in `REFERENCES.md`.
+1. **A youth trainer with real experience:** honest numbers (200+ trained, 150 reached) and real organisations.
+2. **Can actually build websites:** a live site, with the code open on GitHub.
+3. **Learns fast and finishes what he starts:** course projects are added one after another.
+
+References: celinelkw.com (hand-drawn style), joshwcomeau.com (playful but clear, a teacher who builds for the web), bruno-simon.com (memorable interaction, a long-term goal).
+
 ## Working with the owner
 
 - The owner writes in Arabic (Libyan/Gulf dialect). Reply in Arabic. Page content stays in English.
